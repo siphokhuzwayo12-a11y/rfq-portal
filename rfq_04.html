@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/ASUS/Downloads/rfq-04-gaih-boq%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RFQ-04 | Lwandile Engineering Projects (Pty) Ltd — GAIH</title>
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --navy-dark: #061324;
+      --teal: #0f766e;
+      --teal-light: #e6f4f1;
+      --gold: #eab308;
+      --gold-soft: #fef9c3;
+      --ink: #1e293b;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .sheet {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--navy);
+      box-shadow: 0 10px 30px rgba(11, 31, 58, 0.08);
+      overflow: hidden;
+    }
+
+    /* Corporate Letterhead */
+    .letterhead {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: #ffffff;
+      padding: 26px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .logo-box {
+      width: 68px;
+      height: 68px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1.5px solid var(--gold);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .company-name {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .company-sub {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    .company-sub span.gold {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .email-link {
+      color: var(--gold);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .email-link:hover {
+      color: #fde047;
+    }
+
+    .rfq-badge {
+      text-align: right;
+    }
+
+    .rfq-tag {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .rfq-doc-title {
+      margin: 8px 0 0;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    /* Body Content */
+    .content {
+      padding: 28px 32px 36px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      background: var(--teal-light);
+      border-left: 4px solid var(--teal);
+      padding: 16px 18px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 26px;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+
+    .meta-item span {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    h2 {
+      margin: 26px 0 12px;
+      padding-bottom: 6px;
+      font-size: 1.12rem;
+      color: var(--teal);
+      border-bottom: 2px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* Bidder Details Grid */
+    .bidder-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 0 6px 6px 0;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field-group label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+    }
+
+    .bidder-input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #94a3b8;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--ink);
+      background: #ffffff;
+    }
+
+    .bidder-input:focus {
+      outline: 2px solid var(--teal);
+      border-color: var(--teal);
+    }
+
+    /* VAT Registration Selector Slot */
+    .vat-control-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid var(--teal);
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin-top: 12px;
+      margin-bottom: 12px;
+    }
+
+    .vat-control-bar label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .vat-select {
+      min-width: 260px;
+      padding: 7px 10px;
+      border: 1.5px solid var(--teal);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: #ffffff;
+      cursor: pointer;
+    }
+
+    .vat-select:focus {
+      outline: 2px solid var(--gold);
+    }
+
+    .vat-status-pill {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: var(--gold);
+    }
+
+    .flow-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 14px 0 22px;
+    }
+
+    .flow-card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      background: #ffffff;
+    }
+
+    .flow-card.active {
+      border-color: var(--teal);
+      background: #f0fdfa;
+    }
+
+    .flow-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .flow-card.active .flow-label {
+      color: var(--teal);
+    }
+
+    .flow-val {
+      margin-top: 4px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    ul.scope-list {
+      margin: 10px 0 22px;
+      padding-left: 20px;
+    }
+
+    ul.scope-list li {
+      margin-bottom: 7px;
+    }
+
+    /* BOQ Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: var(--navy);
+      color: #ffffff;
+      text-align: left;
+      padding: 11px 12px;
+      font-weight: 600;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    thead th.num,
+    tbody td.num,
+    tfoot td.num {
+      text-align: right;
+    }
+
+    thead th.center,
+    tbody td.center {
+      text-align: center;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    tbody td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    tbody td strong {
+      color: var(--navy);
+    }
+
+    .slot-input {
+      width: 105px;
+      padding: 5px 7px;
+      border: 1px solid #94a3b8;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      text-align: right;
+      color: var(--navy);
+      background: #ffffff;
+    }
+
+    .slot-input:focus {
+      outline: 2px solid var(--teal);
+      border-color: var(--teal);
+    }
+
+    tfoot tr.subtotal-row td {
+      background: var(--teal-light);
+      color: var(--navy);
+      font-weight: 700;
+      padding: 12px;
+      border-top: 2px solid var(--teal);
+    }
+
+    tfoot tr.vat-row td,
+    tfoot tr.total-row td {
+      padding: 9px 12px;
+      font-weight: 600;
+    }
+
+    tfoot tr.total-row td {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 0.98rem;
+      border-top: 2px solid var(--gold);
+    }
+
+    tfoot tr.total-row td.num {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    button.btn {
+      padding: 9px 15px;
+      border-radius: 5px;
+      border: 1px solid var(--navy);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button.btn-primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    button.btn-gmail {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--gold);
+    }
+
+    button.btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    .note-box {
+      margin-top: 14px;
+      padding: 12px 16px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 6px 6px 0;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+
+    .footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 16px 32px;
+      font-size: 0.82rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 3px solid var(--gold);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none;
+        border: none;
+      }
+      .actions {
+        display: none;
+      }
+      .slot-input,
+      .bidder-input,
+      .vat-select {
+        border: none;
+        border-bottom: 1px solid #cbd5e1;
+        background: transparent;
+        padding: 2px 0;
+      }
+      .slot-input {
+        width: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <!-- Corporate Letterhead -->
+    <header class="letterhead">
+      <div class="brand-left">
+        <div class="logo-box" aria-label="Lwandile Engineering Projects Logo">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lwandile Emblem">
+            <path d="M32 4L54 14V32C54 46.5 44.6 56.8 32 60C19.4 56.8 10 46.5 10 32V14L32 4Z" stroke="#eab308" stroke-width="2.5" fill="#0f766e" fill-opacity="0.25"></path>
+            <path d="M21 20V44H43" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="38" cy="24" r="5" stroke="#eab308" stroke-width="2.5"></circle>
+            <path d="M38 16V18M38 30V32M30 24H32M44 24H46" stroke="#eab308" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="company-name">LWANDILE ENGINEERING PROJECTS (PTY) LTD</h1>
+          <p class="company-sub">
+            CIPC Reg: <span class="gold">2024/451894/07</span> • Green Agri-Innovation Hub (GAIH) • Submit to:
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=siphokhuzwayo12@gmail.com" class="email-link gmail-trigger" title="Click to compose quote in Gmail">siphokhuzwayo12@gmail.com</a>
+          </p>
+        </div>
+      </div>
+      <div class="rfq-badge">
+        <span class="rfq-tag">RFQ-04 • BOQ</span>
+        <p class="rfq-doc-title">Civil &amp; Structural Engineering</p>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- Metadata -->
+      <section class="meta-grid" aria-label="RFQ Metadata">
+        <div class="meta-item">
+          <strong>Work Package &amp; Step</strong>
+          <span>WP-04 (W4–W8 • D24–D52) • Step 04 (C-01 / #4)</span>
+        </div>
+        <div class="meta-item">
+          <strong>RFQ &amp; Phase</strong>
+          <span>RFQ-04 • Phase 1 (W1–W8)</span>
+        </div>
+        <div class="meta-item">
+          <strong>Earthworks &amp; Drainage</strong>
+          <span>Grading &amp; Compacted Sub-Base • Perimeter V-Drains</span>
+        </div>
+        <div class="meta-item">
+          <strong>Tracks, Hardstands &amp; Sleeves</strong>
+          <span>1,600 m² Tracks (&lt;=1:12) • Hardstands &amp; Sleeves</span>
+        </div>
+      </section>
+
+      <!-- Bidder Details -->
+      <h2>Bidder / Supplier Details</h2>
+      <section class="bidder-grid" aria-label="Bidder Details">
+        <div class="field-group">
+          <label for="bidder-company">Company / Trading Name</label>
+          <input type="text" id="bidder-company" class="bidder-input" placeholder="Enter registered company name">
+        </div>
+        <div class="field-group">
+          <label for="bidder-reg">CIPC / CIDB / ECSA Ref</label>
+          <input type="text" id="bidder-reg" class="bidder-input" placeholder="e.g. 2020/123456/07 | CIDB Grade / ECSA">
+        </div>
+        <div class="field-group">
+          <label for="bidder-contact">Authorized Representative</label>
+          <input type="text" id="bidder-contact" class="bidder-input" placeholder="Full name &amp; designation">
+        </div>
+        <div class="field-group">
+          <label for="bidder-email">Bidder Email Address</label>
+          <input type="email" id="bidder-email" class="bidder-input" placeholder="name@company.co.za">
+        </div>
+        <div class="field-group">
+          <label for="bidder-phone">Contact Telephone / WhatsApp</label>
+          <input type="tel" id="bidder-phone" class="bidder-input" placeholder="+27 ...">
+        </div>
+        <div class="field-group">
+          <label for="bidder-validity">Quote Validity &amp; Lead Time</label>
+          <input type="text" id="bidder-validity" class="bidder-input" placeholder="e.g. Valid 30 days | Civil works schedule">
+        </div>
+      </section>
+
+      <!-- Dependency Flow -->
+      <h2>Interface &amp; Dependency Flow</h2>
+      <div class="flow-bar">
+        <div class="flow-card">
+          <div class="flow-label">In (Upstream Dependencies)</div>
+          <div class="flow-val">Step 01 (S-01 / RFQ-01) Geotech &amp; NEMA Freeze</div>
+        </div>
+        <div class="flow-card active">
+          <div class="flow-label">Current Scope (RFQ-04 / WP-04 / Step 04 C-01)</div>
+          <div class="flow-val">Earthworks, Drains, 1,600 m² Tracks (&lt;=1:12), Hardstands &amp; Sleeves: Site Grading &amp; Compacted Sub-Base; Perimeter V-Drains; 1,600 m² Service Tracks (&lt;=1:12 Max Gradient); Equipment Hardstands &amp; Pre-Cast Cable/DC/Water Sleeves</div>
+        </div>
+        <div class="flow-card">
+          <div class="flow-label">Out (Downstream Integration)</div>
+          <div class="flow-val">Step 05 (B-01), Step 06 (L-01), Step 07A–C (E-01..E-03) &amp; Step 08 (M-01)</div>
+        </div>
+      </div>
+
+      <!-- Scope Summary -->
+      <h2>Technical Scope Overview</h2>
+      <ul class="scope-list">
+        <li><strong>Site Grading, Compacted Sub-Base &amp; Perimeter V-Drains:</strong> Earthworks comprising site grading, compacted sub-base, and perimeter V-drains within schedule window <code>W4–W8</code> (<code>D24–D52</code>) under Phase 1 (<code>W1–W8</code>), following Step 01 (<code>S-01 / RFQ-01</code>) geotech and NEMA freeze.</li>
+        <li><strong>1,600 m² Service Tracks (&lt;=1:12 Max Gradient):</strong> Construction of <code>1,600 m²</code> of service tracks with a maximum gradient of <code>&lt;=1:12</code>.</li>
+        <li><strong>Equipment Hardstands &amp; Pre-Cast Cable / DC / Water Sleeves:</strong> Civil equipment hardstands and pre-cast cable, DC, and water sleeves installed for utility routing.</li>
+        <li><strong>Handover to Downstream Packages:</strong> Compacted sub-base, V-drains, <code>1,600 m²</code> service tracks (<code>&lt;=1:12</code> max gradient), hardstands, and pre-cast cable/DC sleeves ready for Step 05 (<code>B-01</code>), Step 06 (<code>L-01</code>), Step 07A–C (<code>E-01..E-03</code>), and Step 08 (<code>M-01</code>).</li>
+      </ul>
+
+      <!-- Itemised BOQ -->
+      <h2>Itemised Bill of Quantities (BOQ) — Auto-Calculating Slots</h2>
+
+      <div class="vat-control-bar">
+        <div>
+          <label for="vat-registration-select">VAT Registration Status Slot (Auto-Calculates 15% VAT):</label>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <select id="vat-registration-select" class="vat-select" aria-label="VAT Registration Status Selection">
+            <option value="" selected="">-- Select VAT Registration Status --</option>
+            <option value="vat_registered">VAT Registered (+15% VAT Auto-Calculated)</option>
+            <option value="non_vat">Non-VAT Registered (R0.00 VAT — Total = Subtotal)</option>
+          </select>
+          <span class="vat-status-pill" id="vat-mode-badge">Awaiting Selection</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="boq-table">
+          <thead>
+            <tr>
+              <th style="width: 70px;">Item</th>
+              <th>Description &amp; Technical Specification</th>
+              <th class="center" style="width: 85px;">Unit</th>
+              <th class="num" style="width: 115px;">Qty Slot</th>
+              <th class="num" style="width: 145px;">Rate Slot (ZAR)</th>
+              <th class="num" style="width: 155px;">Amount (ZAR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-row="">
+              <td><strong>04.1</strong></td>
+              <td><strong>Site Grading, Compacted Sub-Base &amp; Perimeter V-Drains</strong> — Cut/fill grading, layer compaction to geotechnical spec &amp; stormwater perimeter V-drains following Step 01 (S-01 / RFQ-01) geotech &amp; NEMA freeze</td>
+              <td class="center">m² / m</td>
+              <td class="num"><input type="number" class="slot-input qty-slot" placeholder="0" min="0" step="any" aria-label="Item 04.1 Quantity Slot"></td>
+              <td class="num"><input type="number" class="slot-input rate-slot" placeholder="0.00" min="0" step="0.01" aria-label="Item 04.1 Rate Slot"></td>
+              <td class="num line-total">R0,00</td>
+            </tr>
+            <tr data-row="">
+              <td><strong>04.2</strong></td>
+              <td><strong>1,600 m² Service Tracks (&lt;=1:12 Max Gradient)</strong> — Formation, sub-base/wearing course &amp; surfacing of 1,600 m² service tracks graded to &lt;=1:12 maximum gradient</td>
+              <td class="center">m²</td>
+              <td class="num"><input type="number" class="slot-input qty-slot" placeholder="0" min="0" step="any" aria-label="Item 04.2 Quantity Slot"></td>
+              <td class="num"><input type="number" class="slot-input rate-slot" placeholder="0.00" min="0" step="0.01" aria-label="Item 04.2 Rate Slot"></td>
+              <td class="num line-total">R0,00</td>
+            </tr>
+            <tr data-row="">
+              <td><strong>04.3</strong></td>
+              <td><strong>Equipment Hardstands</strong> — Reinforced concrete/compacted equipment hardstands supporting Step 05 (B-01), Step 06 (L-01), Step 07A–C (E-01..E-03) &amp; Step 08 (M-01)</td>
+              <td class="center">m² / Lot</td>
+              <td class="num"><input type="number" class="slot-input qty-slot" placeholder="0" min="0" step="any" aria-label="Item 04.3 Quantity Slot"></td>
+              <td class="num"><input type="number" class="slot-input rate-slot" placeholder="0.00" min="0" step="0.01" aria-label="Item 04.3 Rate Slot"></td>
+              <td class="num line-total">R0,00</td>
+            </tr>
+            <tr data-row="">
+              <td><strong>04.4</strong></td>
+              <td><strong>Pre-Cast Cable, DC &amp; Water Sleeves</strong> — Supply &amp; trench/sleeve installation of pre-cast cable, DC &amp; water sleeves at road/track crossings and plant interfaces</td>
+              <td class="center">m / Lot</td>
+              <td class="num"><input type="number" class="slot-input qty-slot" placeholder="0" min="0" step="any" aria-label="Item 04.4 Quantity Slot"></td>
+              <td class="num"><input type="number" class="slot-input rate-slot" placeholder="0.00" min="0" step="0.01" aria-label="Item 04.4 Rate Slot"></td>
+              <td class="num line-total">R0,00</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="subtotal-row">
+              <td colspan="5">Auto-Calculated Subtotal</td>
+              <td class="num" id="subtotal-val">R0,00</td>
+            </tr>
+            <tr class="vat-row">
+              <td colspan="5" id="vat-label-cell">VAT (15% — Select VAT Registered or Non-VAT Registered above)</td>
+              <td class="num" id="vat-val">R0,00</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="5" id="total-label-cell">Auto-Calculated Total</td>
+              <td class="num" id="grand-total-val">R0,00</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-gmail" id="send-gmail-btn">Submit Quotation via Gmail (siphokhuzwayo12@gmail.com)</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+        <button type="button" class="btn btn-secondary" id="clear-boq">Clear All Slots</button>
+      </div>
+
+      <div class="note-box">
+        <strong>Procurement &amp; VAT Note:</strong> All quantity and rate slots start blank and auto-calculate line amounts, subtotal, VAT, and total. Use the <em>VAT Registration Status Slot</em> above to toggle between <strong>VAT Registered</strong> (adds 15% VAT automatically) and <strong>Non-VAT Registered</strong> (R0.00 VAT, total equals subtotal). Click
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=siphokhuzwayo12@gmail.com" class="gmail-trigger" style="color: #0b1f3a; font-weight: 700;">siphokhuzwayo12@gmail.com</a>
+        to compose your submission in Gmail with your bidder details and BOQ summary pre-filled.
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Lwandile Engineering Projects (Pty) Ltd • CIPC: 2024/451894/07</span>
+      <span>Green Agri-Innovation Hub (GAIH) • RFQ-04 • <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=siphokhuzwayo12@gmail.com" class="email-link gmail-trigger">siphokhuzwayo12@gmail.com</a></span>
+    </footer>
+  </div>
+
+  <script>
+    function formatZAR(amount) {
+      return "R" + amount.toLocaleString("en-ZA", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+    }
+
+    function getVatModeLabel() {
+      const mode = document.getElementById("vat-registration-select").value;
+      if (mode === "vat_registered") return "VAT Registered (+15% VAT)";
+      if (mode === "non_vat") return "Non-VAT Registered (0% VAT)";
+      return "Not Selected (0% VAT Applied)";
+    }
+
+    function recalculateBOQ() {
+      const rows = document.querySelectorAll("#boq-table tbody tr[data-row]");
+      let subtotal = 0;
+
+      rows.forEach((row) => {
+        const qtyRaw = row.querySelector(".qty-slot").value;
+        const rateRaw = row.querySelector(".rate-slot").value;
+        const qty = qtyRaw === "" ? 0 : (parseFloat(qtyRaw) || 0);
+        const rate = rateRaw === "" ? 0 : (parseFloat(rateRaw) || 0);
+        const lineTotal = qty * rate;
+        subtotal += lineTotal;
+        row.querySelector(".line-total").textContent = formatZAR(lineTotal);
+      });
+
+      const mode = document.getElementById("vat-registration-select").value;
+      const badge = document.getElementById("vat-mode-badge");
+      const vatLabelCell = document.getElementById("vat-label-cell");
+      const totalLabelCell = document.getElementById("total-label-cell");
+
+      let vat = 0;
+      if (mode === "vat_registered") {
+        vat = subtotal * 0.15;
+        badge.textContent = "VAT Registered • 15% Active";
+        vatLabelCell.textContent = "Auto-Calculated VAT (15% — VAT Registered)";
+        totalLabelCell.textContent = "Auto-Calculated Total (Incl. 15% VAT)";
+      } else if (mode === "non_vat") {
+        vat = 0;
+        badge.textContent = "Non-VAT Registered • R0.00 VAT";
+        vatLabelCell.textContent = "VAT (R0.00 — Non-VAT Registered)";
+        totalLabelCell.textContent = "Auto-Calculated Total (Non-VAT Registered)";
+      } else {
+        vat = 0;
+        badge.textContent = "Awaiting Selection";
+        vatLabelCell.textContent = "VAT (15% — Select VAT Registered or Non-VAT Registered above)";
+        totalLabelCell.textContent = "Auto-Calculated Total";
+      }
+
+      const grandTotal = subtotal + vat;
+
+      document.getElementById("subtotal-val").textContent = formatZAR(subtotal);
+      document.getElementById("vat-val").textContent = formatZAR(vat);
+      document.getElementById("grand-total-val").textContent = formatZAR(grandTotal);
+    }
+
+    function openGmailCompose(e) {
+      if (e) e.preventDefault();
+
+      const company = document.getElementById("bidder-company").value.trim() || "[Company Name]";
+      const reg = document.getElementById("bidder-reg").value.trim() || "[CIPC / CIDB / ECSA Ref]";
+      const contact = document.getElementById("bidder-contact").value.trim() || "[Representative]";
+      const email = document.getElementById("bidder-email").value.trim() || "[Bidder Email]";
+      const phone = document.getElementById("bidder-phone").value.trim() || "[Phone]";
+      const validity = document.getElementById("bidder-validity").value.trim() || "[Validity / Lead Time]";
+      const vatStatus = getVatModeLabel();
+
+      const rows = document.querySelectorAll("#boq-table tbody tr[data-row]");
+      const lines = [];
+      rows.forEach((row) => {
+        const code = row.cells[0].innerText.trim();
+        const desc = row.cells[1].querySelector("strong").innerText.trim();
+        const unit = row.cells[2].innerText.trim();
+        const qty = row.querySelector(".qty-slot").value || "0";
+        const rate = row.querySelector(".rate-slot").value || "0.00";
+        const amt = row.querySelector(".line-total").innerText.trim();
+        lines.push(`${code} | ${desc} | Qty: ${qty} ${unit} @ R${rate} = ${amt}`);
+      });
+
+      const subtotal = document.getElementById("subtotal-val").innerText;
+      const vat = document.getElementById("vat-val").innerText;
+      const total = document.getElementById("grand-total-val").innerText;
+
+      const subject = `RFQ-04 Quotation Submission — ${company} (GAIH WP-04 / Step 04 C-01)`;
+      const body = [
+        "Dear Lwandile Engineering Projects (Pty) Ltd,",
+        "",
+        "Please find below our quotation summary for RFQ-04 (Civil & Structural Engineering — WP-04 / Step 04 C-01 / Phase 1, Green Agri-Innovation Hub):",
+        "",
+        "BIDDER DETAILS:",
+        `- Company: ${company}`,
+        `- CIPC / Accreditation: ${reg}`,
+        `- Contact Person: ${contact}`,
+        `- Email: ${email}`,
+        `- Telephone: ${phone}`,
+        `- Validity / Lead Time: ${validity}`,
+        `- VAT Status: ${vatStatus}`,
+        "",
+        "ITEMISED BOQ SUMMARY:",
+        ...lines,
+        "",
+        `Subtotal: ${subtotal}`,
+        `VAT (${vatStatus}): ${vat}`,
+        `Total: ${total}`,
+        "",
+        "[Please attach the saved PDF copy of this RFQ-04 BOQ before sending.]",
+        "",
+        "Kind regards,",
+        contact,
+        company
+      ].join("\n");
+
+      const gmailUrl =
+        "https://mail.google.com/mail/?view=cm&fs=1" +
+        "&to=" + encodeURIComponent("siphokhuzwayo12@gmail.com") +
+        "&su=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+      window.open(gmailUrl, "_blank", "noopener,noreferrer");
+    }
+
+    document.querySelectorAll(".qty-slot, .rate-slot").forEach((input) => {
+      input.addEventListener("input", recalculateBOQ);
+    });
+
+    document.getElementById("vat-registration-select").addEventListener("change", recalculateBOQ);
+
+    document.querySelectorAll(".gmail-trigger").forEach((el) => {
+      el.addEventListener("click", openGmailCompose);
+    });
+
+    document.getElementById("send-gmail-btn").addEventListener("click", openGmailCompose);
+
+    document.getElementById("clear-boq").addEventListener("click", () => {
+      document.querySelectorAll(".qty-slot, .rate-slot, .bidder-input").forEach((input) => {
+        input.value = "";
+      });
+      document.getElementById("vat-registration-select").value = "";
+      recalculateBOQ();
+    });
+
+    recalculateBOQ();
+  </script>
+
+
+</body></html>
